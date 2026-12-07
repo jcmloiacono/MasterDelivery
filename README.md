@@ -4,7 +4,7 @@
 
 ## English
 
-A historical website for Master Delivery, a food-sector company. The repository contains a customized landing page presenting the company, services and product brands, along with a reservation form and associated frontend assets.
+A historical website for Master Delivery, a food-sector company. The project remained in development and was never published. The repository contains a customized landing page presenting the company, services and product brands, along with a reservation form and associated frontend assets.
 
 ### Project contents
 
@@ -32,7 +32,7 @@ This is a historical snapshot with placeholder content and older dependencies. T
 
 ## Italiano
 
-Versione storica del sito di Master Delivery, azienda del settore alimentare. Il repository contiene una landing page personalizzata con sezioni dedicate all'azienda, ai servizi e ai marchi, oltre a un modulo di prenotazione e alle risorse frontend.
+Versione storica del sito di Master Delivery, azienda del settore alimentare. Il progetto è rimasto in fase di sviluppo e non è mai stato pubblicato. Il repository contiene una landing page personalizzata con sezioni dedicate all'azienda, ai servizi e ai marchi, oltre a un modulo di prenotazione e alle risorse frontend.
 
 ### Contenuto del progetto
 
